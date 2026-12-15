@@ -23,5 +23,6 @@ urlpatterns = [
     path("api/category/",include("category.urls")),
     path("api/account/",include("account.urls")),
     path("api/comments/",include("comments.urls")),
+    path("api/carts/",include("carts.urls")),
 
 ]

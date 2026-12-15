@@ -41,6 +41,7 @@ INSTALLED_APPS = [
     "category",
     "account",
     "comments",
+    "carts",
     "rest_framework",
     "rest_framework.authtoken",
 ]
